@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — The Huddle</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; color: #1a1a1a; line-height: 1.6; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .updated { color: #666; font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 20px; margin-top: 36px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
+  h3 { font-size: 16px; margin-top: 20px; }
+  p, li { font-size: 15px; }
+  ul { padding-left: 20px; }
+  a { color: #0a7d3c; }
+  .note { background: #f7f5ee; border-left: 3px solid #0a7d3c; padding: 10px 14px; font-size: 14px; margin: 16px 0; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="updated">The Huddle — Last updated: July 17, 2026</p>
+
+<p>The Huddle ("we," "our," "us") is a fantasy football companion app. This Privacy Policy explains what information we collect, how we use it, and the choices you have. By using The Huddle, you agree to the practices described here.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>Account information</h3>
+<p>When you create an account, we collect your email address and a unique account identifier, provided either directly or through Sign in with Apple. If you use Sign in with Apple's "Hide My Email" option, we only receive the private relay address Apple generates.</p>
+
+<h3>Fantasy platform connections</h3>
+<p>To show your leagues, rosters, and matchups inside the app, you connect one or more third-party fantasy platforms:</p>
+<ul>
+  <li><strong>ESPN:</strong> You sign in to ESPN through a secure in-app browser window. We capture your ESPN session credentials (espn_s2 and SWID cookies) so the app can retrieve your league and roster data on your behalf. We never see or store your ESPN password — it's entered directly on ESPN's own login page.</li>
+  <li><strong>Sleeper:</strong> You provide your Sleeper username or league ID, which we use to fetch publicly available league data from Sleeper's API.</li>
+  <li><strong>Yahoo:</strong> Yahoo league connection uses Yahoo's official OAuth sign-in. (This feature is currently disabled while we await Yahoo API approval; no Yahoo data is collected until it's enabled.)</li>
+</ul>
+<p>Fantasy platform credentials are stored securely on your device and used only to retrieve your own league data from these third-party services.</p>
+
+<h3>AI chat ("Audible")</h3>
+<p>Messages you send to the in-app AI assistant are transmitted to our backend proxy and then to our AI model provider (Anthropic's Claude) to generate a response. To give useful, personalized answers, your message may be sent along with relevant context from your connected leagues (e.g., your roster, matchup, or recent news). Chat messages are not sold or used to train third-party models beyond what's necessary to generate your response.</p>
+
+<h3>Usage &amp; diagnostic data</h3>
+<p>We use Sentry, a crash-reporting service, to detect and fix bugs. This includes technical data such as device type, OS version, and crash logs. Crash reports are tagged with your internal account ID (not your name or email) so we can investigate issues affecting a specific account if needed.</p>
+
+<h3>Photos</h3>
+<p>If you choose to set a profile photo, the app requests access to your camera or photo library solely for that purpose.</p>
+
+<h2>2. How We Use Information</h2>
+<ul>
+  <li>To operate core app functionality — displaying your leagues, rosters, and matchups.</li>
+  <li>To power the AI chat assistant and personalize its responses to your teams.</li>
+  <li>To maintain your account and let you sign in across sessions.</li>
+  <li>To diagnose crashes and improve app stability.</li>
+  <li>To enforce usage limits (e.g., daily AI call limits) and prevent abuse.</li>
+</ul>
+<p>We do not sell your personal information, and we do not use your data for third-party advertising.</p>
+
+<h2>3. Third-Party Services</h2>
+<p>The Huddle relies on the following third-party services to operate:</p>
+<ul>
+  <li><strong>Supabase</strong> — account authentication and data storage.</li>
+  <li><strong>Anthropic (Claude API)</strong> — powers the AI chat assistant.</li>
+  <li><strong>Sentry</strong> — crash and performance monitoring.</li>
+  <li><strong>ESPN, Sleeper, and Yahoo Fantasy</strong> — source of your connected league data, retrieved directly from each platform using your own credentials/authorization.</li>
+  <li><strong>Apple (Sign in with Apple)</strong> — optional sign-in method.</li>
+</ul>
+<p>Each of these providers has its own privacy practices governing data they process on our behalf.</p>
+
+<h2>4. Data Retention &amp; Deletion</h2>
+<p>You can delete your account at any time from Settings → Delete Account inside the app. Deleting your account removes your account record and associated data from our systems. Data cached locally on your device (such as saved league sessions) is also cleared.</p>
+
+<h2>5. Children's Privacy</h2>
+<p>The Huddle is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, contact us and we will delete it.</p>
+
+<h2>6. Your Choices</h2>
+<ul>
+  <li>You can disconnect a fantasy platform at any time from within the app.</li>
+  <li>You can request deletion of your account and data as described above.</li>
+  <li>You can control camera/photo library access via your device's Settings app.</li>
+</ul>
+
+<h2>7. Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above.</p>
+
+<h2>8. Contact Us</h2>
+<p>Questions about this policy or your data? Contact us at <a href="mailto:[INSERT SUPPORT/PRIVACY EMAIL]">[INSERT SUPPORT/PRIVACY EMAIL]</a>.</p>
+
+<div class="note">
+  <strong>Before publishing:</strong> fill in the last-updated date and a real contact email, then host this file at a stable public URL (e.g. GitHub Pages, since you already have one set up for the data mirror) and use that URL in App Store Connect's Privacy Policy field.
+</div>
+
+</body>
+</html>
